@@ -58,3 +58,17 @@ datasets.push({
   tags: ["energy", "grid", "demand"],
   updated: "2025-01-25",
 });
+
+datasets.push({
+  id: "urban-mobility",
+  name: "Urban Mobility Traces",
+  description:
+    "GPS mobility traces from shared mobility fleets across 60 cities.",
+  provider: "Mobilix",
+  category: "mobility",
+  priceXlm: 220,
+  sizeBytes: 9_700_000_000,
+  rows: 130_000_000,
+  tags: ["mobility", "gps", "cities"],
+  updated: "2025-02-02",
+});
