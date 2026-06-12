@@ -20,3 +20,11 @@ export function searchDatasets(query: string): Dataset[] {
       dataset.tags.some((tag) => tag.toLowerCase().includes(q)),
   );
 }
+
+export function filterByCategory(
+  items: Dataset[],
+  category: DatasetCategory | "all",
+): Dataset[] {
+  if (category === "all") return items;
+  return items.filter((dataset) => dataset.category === category);
+}
