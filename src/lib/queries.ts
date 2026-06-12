@@ -28,3 +28,10 @@ export function filterByCategory(
   if (category === "all") return items;
   return items.filter((dataset) => dataset.category === category);
 }
+
+export function countByCategory(): CategoryCount[] {
+  return CATEGORIES.map((category) => ({
+    category,
+    count: datasets.filter((dataset) => dataset.category === category).length,
+  }));
+}
