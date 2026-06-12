@@ -9,3 +9,14 @@ export function allDatasets(): Dataset[] {
 export function getDataset(id: string): Dataset | undefined {
   return datasets.find((dataset) => dataset.id === id);
 }
+
+export function searchDatasets(query: string): Dataset[] {
+  const q = query.trim().toLowerCase();
+  if (!q) return datasets;
+  return datasets.filter(
+    (dataset) =>
+      dataset.name.toLowerCase().includes(q) ||
+      dataset.description.toLowerCase().includes(q) ||
+      dataset.tags.some((tag) => tag.toLowerCase().includes(q)),
+  );
+}
