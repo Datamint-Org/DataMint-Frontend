@@ -72,3 +72,17 @@ datasets.push({
   tags: ["mobility", "gps", "cities"],
   updated: "2025-02-02",
 });
+
+datasets.push({
+  id: "iot-sensors",
+  name: "Industrial IoT Sensor Stream",
+  description:
+    "Vibration and temperature telemetry from factory floor equipment.",
+  provider: "SensorHub",
+  category: "iot",
+  priceXlm: 175,
+  sizeBytes: 3_400_000_000,
+  rows: 76_000_000,
+  tags: ["iot", "sensors", "industrial"],
+  updated: "2025-02-09",
+});
