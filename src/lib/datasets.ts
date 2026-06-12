@@ -86,3 +86,17 @@ datasets.push({
   tags: ["iot", "sensors", "industrial"],
   updated: "2025-02-09",
 });
+
+datasets.push({
+  id: "air-quality",
+  name: "Urban Air Quality Index",
+  description:
+    "Hourly particulate and ozone readings from 8,000 city monitoring nodes.",
+  provider: "AeroSense",
+  category: "weather",
+  priceXlm: 95,
+  sizeBytes: 2_100_000_000,
+  rows: 61_000_000,
+  tags: ["air", "pollution", "health"],
+  updated: "2025-02-15",
+});
