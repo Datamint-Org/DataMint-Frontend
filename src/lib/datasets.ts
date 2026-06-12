@@ -44,3 +44,17 @@ datasets.push({
   tags: ["health", "genomics", "research"],
   updated: "2025-01-18",
 });
+
+datasets.push({
+  id: "energy-grid",
+  name: "Smart Grid Load Curves",
+  description:
+    "Minute-level electricity demand from 1,200 distribution substations.",
+  provider: "GridCo",
+  category: "energy",
+  priceXlm: 310,
+  sizeBytes: 6_100_000_000,
+  rows: 54_000_000,
+  tags: ["energy", "grid", "demand"],
+  updated: "2025-01-25",
+});
