@@ -16,3 +16,17 @@ datasets.push({
   tags: ["weather", "climate", "timeseries"],
   updated: "2025-01-04",
 });
+
+datasets.push({
+  id: "fx-markets",
+  name: "FX Tick Data",
+  description:
+    "Sub-second foreign exchange tick prices for 28 major currency pairs.",
+  provider: "QuantFeed",
+  category: "finance",
+  priceXlm: 540,
+  sizeBytes: 12_300_000_000,
+  rows: 412_000_000,
+  tags: ["finance", "forex", "ticks"],
+  updated: "2025-01-11",
+});
