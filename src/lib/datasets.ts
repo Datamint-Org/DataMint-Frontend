@@ -156,3 +156,17 @@ datasets.push({
   tags: ["mobility", "transit", "ridership"],
   updated: "2025-03-13",
 });
+
+datasets.push({
+  id: "smart-home",
+  name: "Smart Home Telemetry",
+  description:
+    "Opt-in energy and occupancy telemetry from 30,000 connected homes.",
+  provider: "HomeStream",
+  category: "iot",
+  priceXlm: 200,
+  sizeBytes: 4_200_000_000,
+  rows: 98_000_000,
+  tags: ["iot", "smart-home", "energy"],
+  updated: "2025-03-20",
+});
