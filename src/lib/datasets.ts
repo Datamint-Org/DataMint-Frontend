@@ -114,3 +114,17 @@ datasets.push({
   tags: ["finance", "credit", "risk"],
   updated: "2025-02-21",
 });
+
+datasets.push({
+  id: "clinical-trials",
+  name: "Clinical Trials Outcomes",
+  description:
+    "Structured outcomes and adverse events from 12,000 completed trials.",
+  provider: "MedRegistry",
+  category: "health",
+  priceXlm: 430,
+  sizeBytes: 1_800_000_000,
+  rows: 12_000,
+  tags: ["health", "trials", "outcomes"],
+  updated: "2025-02-28",
+});
