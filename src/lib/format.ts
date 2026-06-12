@@ -18,3 +18,11 @@ export function formatRows(rows: number): string {
   if (rows >= 1_000) return `${(rows / 1_000).toFixed(0)}K rows`;
   return `${rows} rows`;
 }
+
+export function formatDate(iso: string): string {
+  return new Date(iso).toLocaleDateString("en-US", {
+    year: "numeric",
+    month: "short",
+    day: "numeric",
+  });
+}
