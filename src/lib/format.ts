@@ -12,3 +12,9 @@ export function formatBytes(bytes: number): string {
   }
   return `${value.toFixed(value >= 100 || unit === 0 ? 0 : 1)} ${units[unit]}`;
 }
+
+export function formatRows(rows: number): string {
+  if (rows >= 1_000_000) return `${(rows / 1_000_000).toFixed(1)}M rows`;
+  if (rows >= 1_000) return `${(rows / 1_000).toFixed(0)}K rows`;
+  return `${rows} rows`;
+}
