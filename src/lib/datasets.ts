@@ -128,3 +128,17 @@ datasets.push({
   tags: ["health", "trials", "outcomes"],
   updated: "2025-02-28",
 });
+
+datasets.push({
+  id: "solar-output",
+  name: "Rooftop Solar Output",
+  description:
+    "Five-minute generation data from 90,000 residential solar installations.",
+  provider: "SunLedger",
+  category: "energy",
+  priceXlm: 260,
+  sizeBytes: 7_300_000_000,
+  rows: 210_000_000,
+  tags: ["energy", "solar", "renewables"],
+  updated: "2025-03-06",
+});
