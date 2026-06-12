@@ -142,3 +142,17 @@ datasets.push({
   tags: ["energy", "solar", "renewables"],
   updated: "2025-03-06",
 });
+
+datasets.push({
+  id: "transit-ridership",
+  name: "Public Transit Ridership",
+  description:
+    "Daily boardings by route and stop for 140 metropolitan transit agencies.",
+  provider: "TransitGrid",
+  category: "mobility",
+  priceXlm: 140,
+  sizeBytes: 980_000_000,
+  rows: 24_000_000,
+  tags: ["mobility", "transit", "ridership"],
+  updated: "2025-03-13",
+});
