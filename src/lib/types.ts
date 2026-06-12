@@ -18,3 +18,8 @@ export interface Dataset {
   tags: string[];
   updated: string;
 }
+
+export interface CategoryCount {
+  category: DatasetCategory;
+  count: number;
+}
