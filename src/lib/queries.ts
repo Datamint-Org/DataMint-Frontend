@@ -35,3 +35,7 @@ export function countByCategory(): CategoryCount[] {
     count: datasets.filter((dataset) => dataset.category === category).length,
   }));
 }
+
+export function featuredDatasets(limit: number): Dataset[] {
+  return [...datasets].sort((a, b) => b.priceXlm - a.priceXlm).slice(0, limit);
+}
