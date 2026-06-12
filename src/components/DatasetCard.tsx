@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { Dataset } from "@/lib/types";
-import { truncate } from "@/lib/format";
+import { formatBytes, formatRows, truncate } from "@/lib/format";
 import CategoryBadge from "./CategoryBadge";
 import PriceTag from "./PriceTag";
 import TagList from "./TagList";
@@ -24,6 +24,11 @@ export default function DatasetCard({ dataset }: { dataset: Dataset }) {
         </p>
       </div>
       <TagList tags={dataset.tags} />
+      <div className="mt-auto flex gap-4 text-xs text-zinc-500 dark:text-zinc-400">
+        <span>{formatBytes(dataset.sizeBytes)}</span>
+        <span>{formatRows(dataset.rows)}</span>
+        <span>{dataset.provider}</span>
+      </div>
     </Link>
   );
 }
