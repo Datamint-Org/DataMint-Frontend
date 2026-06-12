@@ -5,8 +5,21 @@ Web app for **DataMint**: discover and license tokenized datasets. Built with **
 ## What’s in this repo
 
 - Next.js 16 (App Router), TypeScript, Tailwind CSS
-- Landing and datasets placeholder pages
+- Dataset marketplace with client-side search and category filtering
+- Statically generated dataset detail pages (`/datasets/[id]`) with a not-found fallback
+- Reusable UI components (`Badge`, `CategoryBadge`, `DatasetCard`, `DatasetGrid`, `SearchBar`, `CategoryFilter`, ...) and a typed catalog in `src/lib`
 - Ready for Stellar wallet integration and API wiring
+
+## Project structure
+
+| Path | Purpose |
+|------|---------|
+| `src/lib/types.ts` | Domain types (`Dataset`, `DatasetCategory`) |
+| `src/lib/datasets.ts` | Static dataset catalog (placeholder for the on-chain indexer) |
+| `src/lib/queries.ts` | Search, filtering and selection helpers |
+| `src/lib/format.ts` | Display formatters (price, bytes, rows, dates) |
+| `src/components/` | Presentational and interactive UI components |
+| `src/app/datasets/` | Marketplace and `[id]` detail routes |
 
 ## Prerequisites
 
