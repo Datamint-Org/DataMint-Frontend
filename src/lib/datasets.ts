@@ -100,3 +100,17 @@ datasets.push({
   tags: ["air", "pollution", "health"],
   updated: "2025-02-15",
 });
+
+datasets.push({
+  id: "credit-risk",
+  name: "Consumer Credit Risk Signals",
+  description:
+    "Aggregated, privacy-preserving credit risk features for 4M accounts.",
+  provider: "LedgerIQ",
+  category: "finance",
+  priceXlm: 760,
+  sizeBytes: 5_500_000_000,
+  rows: 4_000_000,
+  tags: ["finance", "credit", "risk"],
+  updated: "2025-02-21",
+});
