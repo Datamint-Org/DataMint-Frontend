@@ -3,7 +3,11 @@ import Link from "next/link";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import CategoryBadge from "@/components/CategoryBadge";
-import { getDataset } from "@/lib/queries";
+import { getDataset, allDatasets } from "@/lib/queries";
+
+export function generateStaticParams() {
+  return allDatasets().map((dataset) => ({ id: dataset.id }));
+}
 
 export default async function DatasetDetailPage({
   params,
