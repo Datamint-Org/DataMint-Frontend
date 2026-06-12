@@ -3,6 +3,7 @@ import { Dataset } from "@/lib/types";
 import { truncate } from "@/lib/format";
 import CategoryBadge from "./CategoryBadge";
 import PriceTag from "./PriceTag";
+import TagList from "./TagList";
 
 export default function DatasetCard({ dataset }: { dataset: Dataset }) {
   return (
@@ -22,6 +23,7 @@ export default function DatasetCard({ dataset }: { dataset: Dataset }) {
           {truncate(dataset.description, 110)}
         </p>
       </div>
+      <TagList tags={dataset.tags} />
     </Link>
   );
 }
