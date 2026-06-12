@@ -3,7 +3,10 @@ import Link from "next/link";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import CategoryBadge from "@/components/CategoryBadge";
+import TagList from "@/components/TagList";
+import Stat from "@/components/Stat";
 import { getDataset, allDatasets } from "@/lib/queries";
+import { formatXlm, formatBytes, formatRows, formatDate } from "@/lib/format";
 
 export function generateStaticParams() {
   return allDatasets().map((dataset) => ({ id: dataset.id }));
@@ -40,6 +43,24 @@ export default async function DatasetDetailPage({
           {dataset.name}
         </h1>
         <p className="mt-3 text-zinc-600 dark:text-zinc-400">{dataset.description}</p>
+        <div className="mt-8 grid grid-cols-2 gap-6 rounded-lg border border-zinc-200 bg-white p-6 sm:grid-cols-4 dark:border-zinc-800 dark:bg-zinc-900">
+          <Stat label="Price" value={formatXlm(dataset.priceXlm)} />
+          <Stat label="Size" value={formatBytes(dataset.sizeBytes)} />
+          <Stat label="Records" value={formatRows(dataset.rows)} />
+          <Stat label="Updated" value={formatDate(dataset.updated)} />
+        </div>
+        <div className="mt-6">
+          <h2 className="text-sm font-semibold text-zinc-900 dark:text-white">Tags</h2>
+          <div className="mt-2">
+            <TagList tags={dataset.tags} />
+          </div>
+        </div>
+        <button
+          type="button"
+          className="mt-8 rounded-full bg-zinc-900 px-6 py-3 text-sm font-medium text-white hover:bg-zinc-800 dark:bg-white dark:text-zinc-900 dark:hover:bg-zinc-200"
+        >
+          License this dataset
+        </button>
       </main>
       <Footer />
     </div>
