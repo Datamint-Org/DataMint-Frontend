@@ -30,3 +30,17 @@ datasets.push({
   tags: ["finance", "forex", "ticks"],
   updated: "2025-01-11",
 });
+
+datasets.push({
+  id: "genomics-panel",
+  name: "Population Genomics Panel",
+  description:
+    "Anonymized variant calls across a 50,000 person reference cohort.",
+  provider: "BioCore",
+  category: "health",
+  priceXlm: 980,
+  sizeBytes: 88_000_000_000,
+  rows: 1_900_000,
+  tags: ["health", "genomics", "research"],
+  updated: "2025-01-18",
+});
