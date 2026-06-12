@@ -5,3 +5,16 @@ export type DatasetCategory =
   | "energy"
   | "mobility"
   | "iot";
+
+export interface Dataset {
+  id: string;
+  name: string;
+  description: string;
+  provider: string;
+  category: DatasetCategory;
+  priceXlm: number;
+  sizeBytes: number;
+  rows: number;
+  tags: string[];
+  updated: string;
+}
