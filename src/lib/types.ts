@@ -25,3 +25,12 @@ export interface CategoryCount {
 }
 
 export type StarRating = 1 | 2 | 3 | 4 | 5;
+
+export interface Review {
+  id: string;
+  datasetId: string;
+  reviewerName: string;
+  rating: StarRating;
+  comment: string;
+  createdAt: string;
+}
