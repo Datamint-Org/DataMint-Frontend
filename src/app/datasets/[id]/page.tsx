@@ -5,7 +5,9 @@ import Footer from "@/components/Footer";
 import CategoryBadge from "@/components/CategoryBadge";
 import TagList from "@/components/TagList";
 import Stat from "@/components/Stat";
+import RatingSummaryCard from "@/components/RatingSummaryCard";
 import { getDataset, allDatasets } from "@/lib/queries";
+import { ratingSummaryForDataset } from "@/lib/reviews";
 import { formatXlm, formatBytes, formatRows, formatDate } from "@/lib/format";
 
 export function generateStaticParams() {
@@ -22,6 +24,8 @@ export default async function DatasetDetailPage({
   if (!dataset) {
     notFound();
   }
+
+  const ratingSummary = ratingSummaryForDataset(dataset.id);
 
   return (
     <div className="flex min-h-screen flex-col bg-zinc-50 dark:bg-zinc-950">
@@ -53,6 +57,12 @@ export default async function DatasetDetailPage({
           <h2 className="text-sm font-semibold text-zinc-900 dark:text-white">Tags</h2>
           <div className="mt-2">
             <TagList tags={dataset.tags} />
+          </div>
+        </div>
+        <div className="mt-8">
+          <h2 className="text-sm font-semibold text-zinc-900 dark:text-white">Ratings</h2>
+          <div className="mt-2">
+            <RatingSummaryCard summary={ratingSummary} />
           </div>
         </div>
         <button
