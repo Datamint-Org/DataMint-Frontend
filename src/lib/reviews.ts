@@ -153,3 +153,22 @@ reviews.push({
   comment: "Feature set is strong out of the box and cut weeks off our risk model development.",
   createdAt: "2025-05-27",
 });
+
+reviews.push({
+  id: "clinical-trials-r1",
+  datasetId: "clinical-trials",
+  reviewerName: "Dr. Miriam Chen",
+  rating: 5,
+  comment:
+    "Structured adverse event data saved our team months of manual cleaning across trial sites.",
+  createdAt: "2025-04-08",
+});
+
+reviews.push({
+  id: "clinical-trials-r2",
+  datasetId: "clinical-trials",
+  reviewerName: "Paul Adeyemi",
+  rating: 4,
+  comment: "Coverage across trials is comprehensive, though the field documentation could be clearer.",
+  createdAt: "2025-06-03",
+});
