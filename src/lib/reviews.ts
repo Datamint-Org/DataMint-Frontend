@@ -117,3 +117,21 @@ reviews.push({
   comment: "Useful readings, but more equipment metadata would help us label failure modes.",
   createdAt: "2025-05-02",
 });
+
+reviews.push({
+  id: "air-quality-r1",
+  datasetId: "air-quality",
+  reviewerName: "Fatima Noor",
+  rating: 5,
+  comment: "Node density is excellent for hyperlocal pollution analysis in dense neighborhoods.",
+  createdAt: "2025-04-25",
+});
+
+reviews.push({
+  id: "air-quality-r2",
+  datasetId: "air-quality",
+  reviewerName: "Greg Thompson",
+  rating: 4,
+  comment: "Hourly cadence is solid. A longer historical backfill would make this even better.",
+  createdAt: "2025-06-15",
+});
