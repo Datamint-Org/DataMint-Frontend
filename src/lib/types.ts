@@ -40,3 +40,5 @@ export interface RatingSummary {
   count: number;
   distribution: Record<StarRating, number>;
 }
+
+export type ReviewSortOption = "newest" | "highest" | "lowest";
