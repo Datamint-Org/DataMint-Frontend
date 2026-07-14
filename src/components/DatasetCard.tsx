@@ -1,11 +1,15 @@
 import Link from "next/link";
 import { Dataset } from "@/lib/types";
 import { formatBytes, formatRows, truncate } from "@/lib/format";
+import { ratingSummaryForDataset } from "@/lib/reviews";
 import CategoryBadge from "./CategoryBadge";
 import PriceTag from "./PriceTag";
 import TagList from "./TagList";
+import AverageRatingBadge from "./AverageRatingBadge";
 
 export default function DatasetCard({ dataset }: { dataset: Dataset }) {
+  const ratingSummary = ratingSummaryForDataset(dataset.id);
+
   return (
     <Link
       href={`/datasets/${dataset.id}`}
@@ -13,7 +17,10 @@ export default function DatasetCard({ dataset }: { dataset: Dataset }) {
     >
       <div className="flex items-center justify-between">
         <CategoryBadge category={dataset.category} />
-        <PriceTag priceXlm={dataset.priceXlm} />
+        <div className="flex items-center gap-2">
+          <AverageRatingBadge average={ratingSummary.average} count={ratingSummary.count} />
+          <PriceTag priceXlm={dataset.priceXlm} />
+        </div>
       </div>
       <div>
         <h3 className="text-base font-semibold text-zinc-900 dark:text-white">
