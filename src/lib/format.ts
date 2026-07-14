@@ -47,3 +47,7 @@ export function formatRelativeDate(iso: string): string {
   const diffYears = Math.floor(diffMonths / 12);
   return `${pluralize(diffYears, "year")} ago`;
 }
+
+export function formatRating(rating: number): string {
+  return rating.toFixed(1);
+}
