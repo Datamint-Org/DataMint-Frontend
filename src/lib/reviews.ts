@@ -99,3 +99,21 @@ reviews.push({
   comment: "Exactly what we needed for our transit planning simulations across 60 cities.",
   createdAt: "2025-06-09",
 });
+
+reviews.push({
+  id: "iot-sensors-r1",
+  datasetId: "iot-sensors",
+  reviewerName: "Robert Klein",
+  rating: 4,
+  comment: "Vibration data is detailed enough to power a solid predictive maintenance model.",
+  createdAt: "2025-03-28",
+});
+
+reviews.push({
+  id: "iot-sensors-r2",
+  datasetId: "iot-sensors",
+  reviewerName: "Aiko Tanaka",
+  rating: 3,
+  comment: "Useful readings, but more equipment metadata would help us label failure modes.",
+  createdAt: "2025-05-02",
+});
