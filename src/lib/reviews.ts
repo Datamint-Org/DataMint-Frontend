@@ -62,3 +62,22 @@ reviews.push({
     "Pricey, but the variant call quality easily justified the cost for our research budget.",
   createdAt: "2025-06-01",
 });
+
+reviews.push({
+  id: "energy-grid-r1",
+  datasetId: "energy-grid",
+  reviewerName: "Lucas Ferreira",
+  rating: 4,
+  comment:
+    "Minute-level granularity is great for demand modeling. Would love a few more substations.",
+  createdAt: "2025-03-05",
+});
+
+reviews.push({
+  id: "energy-grid-r2",
+  datasetId: "energy-grid",
+  reviewerName: "Ingrid Solberg",
+  rating: 5,
+  comment: "Substation coverage is impressive and the feed has been rock solid.",
+  createdAt: "2025-05-20",
+});
