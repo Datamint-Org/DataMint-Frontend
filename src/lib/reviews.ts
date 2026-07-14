@@ -1,4 +1,4 @@
-import { Review } from "./types";
+import { Review, RatingSummary, StarRating } from "./types";
 
 /** Static review catalog used while the on-chain registry indexer is built. */
 export const reviews: Review[] = [];
@@ -229,4 +229,16 @@ reviews.push({
 
 export function getReviewsForDataset(datasetId: string): Review[] {
   return reviews.filter((review) => review.datasetId === datasetId);
+}
+
+export function ratingSummaryForDataset(datasetId: string): RatingSummary {
+  const items = getReviewsForDataset(datasetId);
+  const distribution: Record<StarRating, number> = { 1: 0, 2: 0, 3: 0, 4: 0, 5: 0 };
+  items.forEach((review) => {
+    distribution[review.rating] += 1;
+  });
+  const average = items.length
+    ? items.reduce((sum, review) => sum + review.rating, 0) / items.length
+    : 0;
+  return { average, count: items.length, distribution };
 }
