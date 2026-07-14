@@ -81,3 +81,21 @@ reviews.push({
   comment: "Substation coverage is impressive and the feed has been rock solid.",
   createdAt: "2025-05-20",
 });
+
+reviews.push({
+  id: "urban-mobility-r1",
+  datasetId: "urban-mobility",
+  reviewerName: "Tariq Hassan",
+  rating: 4,
+  comment: "Traces are clean overall, though coverage thins out in some smaller cities.",
+  createdAt: "2025-04-18",
+});
+
+reviews.push({
+  id: "urban-mobility-r2",
+  datasetId: "urban-mobility",
+  reviewerName: "Chloe Bennett",
+  rating: 5,
+  comment: "Exactly what we needed for our transit planning simulations across 60 cities.",
+  createdAt: "2025-06-09",
+});
