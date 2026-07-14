@@ -22,3 +22,23 @@ reviews.push({
     "Great breadth of stations. Files are large, but the documentation made ingestion painless.",
   createdAt: "2025-05-14",
 });
+
+reviews.push({
+  id: "fx-markets-r1",
+  datasetId: "fx-markets",
+  reviewerName: "Priya Raman",
+  rating: 5,
+  comment:
+    "Sub-second precision across all 28 pairs made our backtests dramatically more realistic.",
+  createdAt: "2025-03-22",
+});
+
+reviews.push({
+  id: "fx-markets-r2",
+  datasetId: "fx-markets",
+  reviewerName: "Marcus Webb",
+  rating: 3,
+  comment:
+    "Data quality is excellent but the sheer tick volume was a challenge to ingest without more compute.",
+  createdAt: "2025-04-30",
+});
