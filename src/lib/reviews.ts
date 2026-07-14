@@ -2,3 +2,23 @@ import { Review } from "./types";
 
 /** Static review catalog used while the on-chain registry indexer is built. */
 export const reviews: Review[] = [];
+
+reviews.push({
+  id: "global-weather-r1",
+  datasetId: "global-weather",
+  reviewerName: "Elena Marsh",
+  rating: 5,
+  comment:
+    "Station coverage is incredible and the hourly cadence made our climate models far more accurate.",
+  createdAt: "2025-04-02",
+});
+
+reviews.push({
+  id: "global-weather-r2",
+  datasetId: "global-weather",
+  reviewerName: "Devon Cole",
+  rating: 4,
+  comment:
+    "Great breadth of stations. Files are large, but the documentation made ingestion painless.",
+  createdAt: "2025-05-14",
+});
