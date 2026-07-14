@@ -172,3 +172,21 @@ reviews.push({
   comment: "Coverage across trials is comprehensive, though the field documentation could be clearer.",
   createdAt: "2025-06-03",
 });
+
+reviews.push({
+  id: "solar-output-r1",
+  datasetId: "solar-output",
+  reviewerName: "Sofia Bianchi",
+  rating: 5,
+  comment: "Five-minute generation data is ideal for short-horizon forecasting models.",
+  createdAt: "2025-04-12",
+});
+
+reviews.push({
+  id: "solar-output-r2",
+  datasetId: "solar-output",
+  reviewerName: "Jamal Carter",
+  rating: 4,
+  comment: "Installation coverage is broad, with just a few regional gaps in rural areas.",
+  createdAt: "2025-05-30",
+});
