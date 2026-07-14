@@ -34,3 +34,9 @@ export interface Review {
   comment: string;
   createdAt: string;
 }
+
+export interface RatingSummary {
+  average: number;
+  count: number;
+  distribution: Record<StarRating, number>;
+}
