@@ -23,3 +23,5 @@ export interface CategoryCount {
   category: DatasetCategory;
   count: number;
 }
+
+export type StarRating = 1 | 2 | 3 | 4 | 5;
