@@ -1,3 +1,5 @@
+import { formatRating } from "@/lib/format";
+
 const STAR_COUNT = 5;
 const STARS = "★".repeat(STAR_COUNT);
 
@@ -7,7 +9,11 @@ export default function RatingStars({ rating }: { rating: number }) {
   const percentage = (quantized / STAR_COUNT) * 100;
 
   return (
-    <div className="relative inline-flex text-zinc-300 dark:text-zinc-700">
+    <div
+      className="relative inline-flex text-zinc-300 dark:text-zinc-700"
+      role="img"
+      aria-label={`${formatRating(clamped)} out of ${STAR_COUNT} stars`}
+    >
       <span aria-hidden="true">{STARS}</span>
       <span
         aria-hidden="true"
