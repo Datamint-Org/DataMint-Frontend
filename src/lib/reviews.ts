@@ -135,3 +135,21 @@ reviews.push({
   comment: "Hourly cadence is solid. A longer historical backfill would make this even better.",
   createdAt: "2025-06-15",
 });
+
+reviews.push({
+  id: "credit-risk-r1",
+  datasetId: "credit-risk",
+  reviewerName: "Helen Draper",
+  rating: 4,
+  comment: "The privacy-preserving aggregation is handled thoughtfully and passed our compliance review.",
+  createdAt: "2025-03-14",
+});
+
+reviews.push({
+  id: "credit-risk-r2",
+  datasetId: "credit-risk",
+  reviewerName: "Victor Osei",
+  rating: 5,
+  comment: "Feature set is strong out of the box and cut weeks off our risk model development.",
+  createdAt: "2025-05-27",
+});
