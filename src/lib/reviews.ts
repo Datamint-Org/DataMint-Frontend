@@ -1,4 +1,4 @@
-import { Review, RatingSummary, StarRating } from "./types";
+import { Review, RatingSummary, ReviewSortOption, StarRating } from "./types";
 
 /** Static review catalog used while the on-chain registry indexer is built. */
 export const reviews: Review[] = [];
@@ -241,4 +241,19 @@ export function ratingSummaryForDataset(datasetId: string): RatingSummary {
     ? items.reduce((sum, review) => sum + review.rating, 0) / items.length
     : 0;
   return { average, count: items.length, distribution };
+}
+
+export function sortReviews(items: Review[], by: ReviewSortOption): Review[] {
+  const sorted = [...items];
+  switch (by) {
+    case "highest":
+      return sorted.sort((a, b) => b.rating - a.rating);
+    case "lowest":
+      return sorted.sort((a, b) => a.rating - b.rating);
+    case "newest":
+    default:
+      return sorted.sort(
+        (a, b) => new Date(b.createdAt).getTime() - new Date(a.createdAt).getTime(),
+      );
+  }
 }
