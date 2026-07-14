@@ -190,3 +190,21 @@ reviews.push({
   comment: "Installation coverage is broad, with just a few regional gaps in rural areas.",
   createdAt: "2025-05-30",
 });
+
+reviews.push({
+  id: "transit-ridership-r1",
+  datasetId: "transit-ridership",
+  reviewerName: "Anders Lindqvist",
+  rating: 4,
+  comment: "Route and stop level detail is genuinely useful for our service planning work.",
+  createdAt: "2025-03-19",
+});
+
+reviews.push({
+  id: "transit-ridership-r2",
+  datasetId: "transit-ridership",
+  reviewerName: "Rosa Delgado",
+  rating: 5,
+  comment: "Spanning 140 agencies made this perfect for benchmarking ridership recovery trends.",
+  createdAt: "2025-06-11",
+});
