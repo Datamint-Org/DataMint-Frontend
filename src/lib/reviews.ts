@@ -226,3 +226,7 @@ reviews.push({
   comment: "Occupancy signals are extremely clean and paired well with our energy models.",
   createdAt: "2025-06-18",
 });
+
+export function getReviewsForDataset(datasetId: string): Review[] {
+  return reviews.filter((review) => review.datasetId === datasetId);
+}
