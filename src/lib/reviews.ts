@@ -42,3 +42,23 @@ reviews.push({
     "Data quality is excellent but the sheer tick volume was a challenge to ingest without more compute.",
   createdAt: "2025-04-30",
 });
+
+reviews.push({
+  id: "genomics-panel-r1",
+  datasetId: "genomics-panel",
+  reviewerName: "Dr. Naomi Ito",
+  rating: 5,
+  comment:
+    "Anonymization is handled well and the cohort diversity is exactly what our study needed.",
+  createdAt: "2025-04-10",
+});
+
+reviews.push({
+  id: "genomics-panel-r2",
+  datasetId: "genomics-panel",
+  reviewerName: "Samuel Grant",
+  rating: 4,
+  comment:
+    "Pricey, but the variant call quality easily justified the cost for our research budget.",
+  createdAt: "2025-06-01",
+});
