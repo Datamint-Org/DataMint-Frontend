@@ -1,17 +1,21 @@
 const STAR_COUNT = 5;
+const STARS = "★".repeat(STAR_COUNT);
 
 export default function RatingStars({ rating }: { rating: number }) {
-  const filled = Math.round(rating);
+  const clamped = Math.max(0, Math.min(STAR_COUNT, rating));
+  const quantized = Math.round(clamped * 2) / 2;
+  const percentage = (quantized / STAR_COUNT) * 100;
+
   return (
-    <div className="flex items-center gap-0.5 text-amber-500">
-      {Array.from({ length: STAR_COUNT }, (_, i) => (
-        <span
-          key={i}
-          className={i < filled ? "" : "text-zinc-300 dark:text-zinc-700"}
-        >
-          ★
-        </span>
-      ))}
+    <div className="relative inline-flex text-zinc-300 dark:text-zinc-700">
+      <span aria-hidden="true">{STARS}</span>
+      <span
+        aria-hidden="true"
+        className="absolute inset-0 overflow-hidden text-amber-500"
+        style={{ width: `${percentage}%` }}
+      >
+        {STARS}
+      </span>
     </div>
   );
 }
