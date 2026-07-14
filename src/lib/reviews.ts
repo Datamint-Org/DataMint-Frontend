@@ -208,3 +208,21 @@ reviews.push({
   comment: "Spanning 140 agencies made this perfect for benchmarking ridership recovery trends.",
   createdAt: "2025-06-11",
 });
+
+reviews.push({
+  id: "smart-home-r1",
+  datasetId: "smart-home",
+  reviewerName: "Ben Whitfield",
+  rating: 3,
+  comment: "Solid opt-in telemetry, though the sample of connected homes was smaller than we hoped.",
+  createdAt: "2025-04-22",
+});
+
+reviews.push({
+  id: "smart-home-r2",
+  datasetId: "smart-home",
+  reviewerName: "Nadia Popescu",
+  rating: 5,
+  comment: "Occupancy signals are extremely clean and paired well with our energy models.",
+  createdAt: "2025-06-18",
+});
